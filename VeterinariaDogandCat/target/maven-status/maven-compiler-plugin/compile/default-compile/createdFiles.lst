@@ -1,0 +1,9 @@
+com\mycompany\veterinariadogandcat\Controlador\ClienteControl.class
+com\mycompany\veterinariadogandcat\Modelo\Proveedor.class
+com\mycompany\veterinariadogandcat\Controlador\ProveedorControl.class
+com\mycompany\veterinariadogandcat\resources\JavaEE8Resource.class
+com\mycompany\veterinariadogandcat\Conexion\ConexionBD.class
+com\mycompany\veterinariadogandcat\JAXRSConfiguration.class
+com\mycompany\veterinariadogandcat\ModeloDAO\ProveedorDAO.class
+com\mycompany\veterinariadogandcat\ModeloDAO\ClienteDAO.class
+com\mycompany\veterinariadogandcat\Modelo\Cliente.class
